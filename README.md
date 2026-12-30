@@ -29,4 +29,4 @@ Phân tích hiệu quả giao hàng của sàn thương mại điện tử Vela 
 - Dự báo tác động: Nếu hoàn thành đủ 3 việc, OTIF ước tính đạt tối đa khoảng 93,3%, vẫn chưa chạm mốc 95%.
 
 ## Bài thuyết trình
-Link:: https://youtu.be/VS4Ozq49_H0
+Link:: [eDA Conquer: Mod3 - Vela's Supply Chain](https://youtu.be/VS4Ozq49_H0)
